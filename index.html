@@ -1,0 +1,739 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sriram M | Java Developer | Software Tester | Full Stack Developer Portfolio</title>
+    
+    <!-- SEO Meta Tags -->
+    <meta name="description" content="Professional portfolio of Sriram M - Java Developer, Software Tester, and Full Stack Developer. Discover projects, internships, skills, and education.">
+    <meta name="keywords" content="Sriram M, Sriram, Java Developer, Software Tester, Full Stack Developer, Software Engineer Portfolio, Sengunthar Engineering College, B.Tech IT, Fresher Developer">
+    <meta name="author" content="Sriram M">
+    <meta name="robots" content="index, follow">
+    
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Sriram M | Software Developer Portfolio">
+    <meta property="og:description" content="Entry-level Software Developer specialized in Java, Software Testing, and Web Development.">
+    <meta property="og:image" content="https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?q=80&w=1964&auto=format&fit=crop">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Outfit:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="dark-theme">
+    <!-- Loader Screen -->
+    <div id="loader" class="loader-container">
+        <div class="spinner">
+            <div class="double-bounce1"></div>
+            <div class="double-bounce2"></div>
+        </div>
+        <p class="loader-text">Loading Portfolio...</p>
+    </div>
+
+    <!-- Scroll Progress Indicator -->
+    <div id="scroll-progress"></div>
+
+    <!-- Sticky Navbar -->
+    <header class="header">
+        <nav class="navbar" id="navbar">
+            <div class="logo">
+                <a href="#hero" class="logo-link">
+                    <span class="logo-bracket">&lt;</span>SRIRAM <span class="logo-dot"> </span> <span class="logo-bracket">/&gt;</span>
+                </a>
+            </div>
+            
+            <ul class="nav-menu" id="nav-menu">
+                <li class="nav-item"><a href="#hero" class="nav-link active">Home</a></li>
+                <li class="nav-item"><a href="#about" class="nav-link">About</a></li>
+                <li class="nav-item"><a href="#education" class="nav-link">Education</a></li>
+                <li class="nav-item"><a href="#skills" class="nav-link">Skills</a></li>
+                <li class="nav-item"><a href="#experience" class="nav-link">Experience</a></li>
+                <li class="nav-item"><a href="#projects" class="nav-link">Projects</a></li>
+                <li class="nav-item"><a href="#certifications" class="nav-link">Certifications</a></li>
+                <li class="nav-item"><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+
+            <div class="nav-actions">
+                <!-- Light/Dark Mode Toggle -->
+                <button id="theme-toggle" class="theme-toggle-btn" aria-label="Toggle theme">
+                    <i class="fa-solid fa-moon moon-icon"></i>
+                    <i class="fa-solid fa-sun sun-icon"></i>
+                </button>
+                
+                <!-- Mobile Navigation Hamburger -->
+                <button class="hamburger" id="hamburger" aria-label="Open mobile menu">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </button>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="hero" class="hero-section">
+            <div class="bg-grid-overlay"></div>
+            <div class="hero-blob hero-blob-1"></div>
+            <div class="hero-blob hero-blob-2"></div>
+            
+            <div class="container hero-container">
+                <div class="hero-content">
+                    <span class="hero-subtitle reveal-element">Welcome to my professional space</span>
+                    <h1 class="hero-title reveal-element">
+                        Hi, I'm <span class="highlight">Sriram M</span>
+                    </h1>
+                    <h2 class="hero-role reveal-element">
+                        I am a <span class="typing-text"></span><span class="cursor">&nbsp;</span>
+                    </h2>
+                    <p class="hero-desc reveal-element">
+                        Entry-level Software Developer with training in Core Java, OOP, SQL, Web Development, and Software Testing. Passionate about building scalable applications and continuously learning new technologies.
+                    </p>
+                    <div class="hero-buttons reveal-element">
+                        <a href="mailto:sriram130205@gmail.com" class="btn btn-primary">
+                            <i class="fa-solid fa-paper-plane btn-icon"></i> Contact Me
+                        </a>
+                        <a href="#" class="btn btn-secondary" id="download-cv-btn">
+                            <i class="fa-solid fa-download btn-icon"></i> Download Resume
+                        </a>
+                    </div>
+                    <div class="hero-socials reveal-element">
+                        <a href="https://www.linkedin.com/in/sriram-m-5658m" target="_blank" rel="noopener" class="social-icon-link" aria-label="LinkedIn">
+                            <i class="fa-brands fa-linkedin-in"></i>
+                        </a>
+                        <a href="https://github.com" target="_blank" rel="noopener" class="social-icon-link" aria-label="GitHub">
+                            <i class="fa-brands fa-github"></i>
+                        </a>
+                        <a href="mailto:sriram130205@gmail.com" class="social-icon-link" aria-label="Email">
+                            <i class="fa-solid fa-envelope"></i>
+                        </a>
+                        <a href="tel:8680895658" class="social-icon-link" aria-label="Phone">
+                            <i class="fa-solid fa-phone"></i>
+                        </a>
+                    </div>
+                </div>
+                <div class="hero-visual reveal-element">
+                    <div class="visual-wrapper">
+                        <div class="visual-glow"></div>
+                        <div class="visual-card-glass">
+                            <div class="window-header">
+                                <div class="window-dot red"></div>
+                                <div class="window-dot yellow"></div>
+                                <div class="window-dot green"></div>
+                                <span class="window-title">sriram_profile.java</span>
+                            </div>
+                            <div class="code-editor">
+                                <span class="code-line num">1</span><span class="code-keyword">public class</span> <span class="code-class">Developer</span> {<br>
+                                <span class="code-line num">2</span>&nbsp;&nbsp;&nbsp;&nbsp;<span class="code-keyword">private</span> <span class="code-type">String</span> name = <span class="code-string">"Sriram M"</span>;<br>
+                                <span class="code-line num">3</span>&nbsp;&nbsp;&nbsp;&nbsp;<span class="code-keyword">private</span> <span class="code-type">String[]</span> roles = {<span class="code-string">"Java"</span>, <span class="code-string">"QA"</span>, <span class="code-string">"Full Stack"</span>};<br>
+                                <span class="code-line num">4</span>&nbsp;&nbsp;&nbsp;&nbsp;<span class="code-keyword">private</span> <span class="code-type">double</span> cgpa = <span class="code-number">8.10</span>;<br>
+                                <span class="code-line num">5</span><br>
+                                <span class="code-line num">6</span>&nbsp;&nbsp;&nbsp;&nbsp;<span class="code-keyword">public void</span> <span class="code-method">code</span>() {<br>
+                                <span class="code-line num">7</span>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<span class="code-keyword">while</span>(<span class="code-keyword">true</span>) {<br>
+                                <span class="code-line num">8</span>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;System.out.println(<span class="code-string">"Building scalable apps..."</span>);<br>
+                                <span class="code-line num">9</span>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;}<br>
+                                <span class="code-line num">10</span>&nbsp;&nbsp;&nbsp;&nbsp;}<br>
+                                <span class="code-line num">11</span>}
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <a href="#about" class="scroll-down-indicator" aria-label="Scroll to About Me section">
+                <i class="fa-solid fa-chevron-down scroll-arrow"></i>
+            </a>
+        </section>
+
+        <!-- About Me Section -->
+        <section id="about" class="about-section section-padding">
+            <div class="container">
+                <div class="section-header reveal-element">
+                    <h2 class="section-title">About Me</h2>
+                    <div class="section-underline"></div>
+                </div>
+
+                <div class="about-grid">
+                    <div class="about-text-column reveal-element">
+                        <h3 class="about-subtitle">Empowering business solutions through clean, reliable code.</h3>
+                        <p class="about-description">
+                            I am a graduate of B.Tech in Information Technology with a specialized minor in Full Stack Development. As a fresher, I have invested my energy in building a strong foundation in Object-Oriented Programming (OOP) via Java, mastering database query writing with MySQL, and understanding the core methodologies of modern Software Development Life Cycles (SDLC).
+                        </p>
+                        <p class="about-description">
+                            My hybrid capability as a Java Developer and a Software Tester allows me to view application lifecycles from two critical dimensions: writing efficient modular logic and proactively identifying system flaws to ensure production-level stability.
+                        </p>
+                        
+                        <!-- Fast Stats Grid -->
+                        <div class="stats-grid">
+                            <div class="stat-card glass-card">
+                                <span class="stat-num" data-val="8">0</span><span class="stat-decimal">.10</span>
+                                <p class="stat-label">B.Tech CGPA</p>
+                            </div>
+                            <div class="stat-card glass-card">
+                                <span class="stat-num" data-val="3">0</span>
+                                <p class="stat-label">Internships Done</p>
+                            </div>
+                            <div class="stat-card glass-card">
+                                <span class="stat-num" data-val="2">0</span>
+                                <p class="stat-label">Core Projects</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="about-details-column reveal-element">
+                        <div class="glass-card details-card">
+                            <h4 class="details-title">Quick Information</h4>
+                            <ul class="details-list">
+                                <li>
+                                    <span class="detail-label"><i class="fa-solid fa-graduation-cap label-icon"></i> Degree:</span>
+                                    <span class="detail-val">B.Tech Information Technology</span>
+                                </li>
+                                <li>
+                                    <span class="detail-label"><i class="fa-solid fa-award label-icon"></i> Specialization:</span>
+                                    <span class="detail-val">Minor in Full Stack Development</span>
+                                </li>
+                                <li>
+                                    <span class="detail-label"><i class="fa-solid fa-map-location-dot label-icon"></i> Location:</span>
+                                    <span class="detail-val">Tamil Nadu, India</span>
+                                </li>
+                                <li>
+                                    <span class="detail-label"><i class="fa-solid fa-briefcase label-icon"></i> Career Goal:</span>
+                                    <span class="detail-val">Full-time Software Engineer / Quality Assurance Engineer</span>
+                                </li>
+                            </ul>
+                            
+                            <div class="interests-container">
+                                <h5 class="interests-title">Core Interests</h5>
+                                <div class="tags-cloud">
+                                    <span class="tag">Java Development</span>
+                                    <span class="tag">Software QA & Testing</span>
+                                    <span class="tag">Web Architectures</span>
+                                    <span class="tag">Problem Solving</span>
+                                    <span class="tag">Data Structures</span>
+                                    <span class="tag">Automation Tools</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Education Section -->
+        <section id="education" class="education-section section-padding bg-alt">
+            <div class="container">
+                <div class="section-header reveal-element">
+                    <h2 class="section-title">Education</h2>
+                    <div class="section-underline"></div>
+                </div>
+
+                <div class="education-container reveal-element">
+                    <div class="glass-card education-card">
+                        <div class="edu-icon-box">
+                            <i class="fa-solid fa-university"></i>
+                        </div>
+                        <div class="edu-details">
+                            <div class="edu-meta">
+                                <span class="edu-duration"><i class="fa-solid fa-calendar-days"></i> 2022 – 2026</span>
+                                <span class="edu-grade"><i class="fa-solid fa-star"></i> CGPA: 8.10/10</span>
+                            </div>
+                            <h3 class="edu-institute">Sengunthar Engineering College</h3>
+                            <h4 class="edu-degree">Bachelor of Technology (B.Tech) - Information Technology</h4>
+                            <p class="edu-description">
+                                Focusing on core computer science subjects including OOP implementation, Database management systems, web networks, and modern system design. Pursuing a Minor in Full Stack Development to master frontend & backend workflows.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Technical Skills Section -->
+        <section id="skills" class="skills-section section-padding">
+            <div class="container">
+                <div class="section-header reveal-element">
+                    <h2 class="section-title">Technical Skills</h2>
+                    <div class="section-underline"></div>
+                </div>
+
+                <div class="skills-grid">
+                    <!-- Progress Bar Column -->
+                    <div class="skills-column progress-skills reveal-element">
+                        <h3 class="skills-sub-title"><i class="fa-solid fa-code-branch title-ico"></i> Proficiency Levels</h3>
+                        
+                        <div class="skill-progress-item">
+                            <div class="skill-progress-info">
+                                <span class="skill-name">Java (Core & OOP)</span>
+                                <span class="skill-percent" data-target="85">0%</span>
+                            </div>
+                            <div class="skill-progress-bar-bg">
+                                <div class="skill-progress-bar" style="width: 0%;"></div>
+                            </div>
+                        </div>
+                        
+                        <div class="skill-progress-item">
+                            <div class="skill-progress-info">
+                                <span class="skill-name">HTML5 / CSS3</span>
+                                <span class="skill-percent" data-target="90">0%</span>
+                            </div>
+                            <div class="skill-progress-bar-bg">
+                                <div class="skill-progress-bar" style="width: 0%;"></div>
+                            </div>
+                        </div>
+                        
+                        <div class="skill-progress-item">
+                            <div class="skill-progress-info">
+                                <span class="skill-name">MySQL</span>
+                                <span class="skill-percent" data-target="80">0%</span>
+                            </div>
+                            <div class="skill-progress-bar-bg">
+                                <div class="skill-progress-bar" style="width: 0%;"></div>
+                            </div>
+                        </div>
+                        
+                        <div class="skill-progress-item">
+                            <div class="skill-progress-info">
+                                <span class="skill-name">JavaScript</span>
+                                <span class="skill-percent" data-target="75">0%</span>
+                            </div>
+                            <div class="skill-progress-bar-bg">
+                                <div class="skill-progress-bar" style="width: 0%;"></div>
+                            </div>
+                        </div>
+
+                        <div class="skill-progress-item">
+                            <div class="skill-progress-info">
+                                <span class="skill-name">Software QA & Testing</span>
+                                <span class="skill-percent" data-target="80">0%</span>
+                            </div>
+                            <div class="skill-progress-bar-bg">
+                                <div class="skill-progress-bar" style="width: 0%;"></div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Skill Categories Grid -->
+                    <div class="skills-column categories-skills reveal-element">
+                        <h3 class="skills-sub-title"><i class="fa-solid fa-shapes title-ico"></i> Categories</h3>
+                        
+                        <div class="skill-cards-wrapper">
+                            <div class="skill-mini-card glass-card">
+                                <div class="sm-card-header">
+                                    <i class="fa-solid fa-code sm-card-icon"></i>
+                                    <h4>Programming Languages</h4>
+                                </div>
+                                <div class="sm-card-tags">
+                                    <span class="skill-tag-badge">Java</span>
+                                    <span class="skill-tag-badge">PHP</span>
+                                    <span class="skill-tag-badge">Python (Basic)</span>
+                                </div>
+                            </div>
+
+                            <div class="skill-mini-card glass-card">
+                                <div class="sm-card-header">
+                                    <i class="fa-solid fa-window-restore sm-card-icon"></i>
+                                    <h4>Frontend & Styling</h4>
+                                </div>
+                                <div class="sm-card-tags">
+                                    <span class="skill-tag-badge">HTML5</span>
+                                    <span class="skill-tag-badge">CSS3</span>
+                                    <span class="skill-tag-badge">JavaScript</span>
+                                </div>
+                            </div>
+
+                            <div class="skill-mini-card glass-card">
+                                <div class="sm-card-header">
+                                    <i class="fa-solid fa-database sm-card-icon"></i>
+                                    <h4>Database & Backend</h4>
+                                </div>
+                                <div class="sm-card-tags">
+                                    <span class="skill-tag-badge">MySQL</span>
+                                </div>
+                            </div>
+
+                            <div class="skill-mini-card glass-card">
+                                <div class="sm-card-header">
+                                    <i class="fa-solid fa-screwdriver-wrench sm-card-icon"></i>
+                                    <h4>Development Tools</h4>
+                                </div>
+                                <div class="sm-card-tags">
+                                    <span class="skill-tag-badge">VS Code</span>
+                                    <span class="skill-tag-badge">Eclipse IDE</span>
+                                    <span class="skill-tag-badge">Git</span>
+                                    <span class="skill-tag-badge">GitHub</span>
+                                </div>
+                            </div>
+
+                            <div class="skill-mini-card glass-card">
+                                <div class="sm-card-header">
+                                    <i class="fa-solid fa-brain sm-card-icon"></i>
+                                    <h4>Core Concepts</h4>
+                                </div>
+                                <div class="sm-card-tags">
+                                    <span class="skill-tag-badge">OOP</span>
+                                    <span class="skill-tag-badge">Exception Handling</span>
+                                    <span class="skill-tag-badge">Multithreading</span>
+                                    <span class="skill-tag-badge">Data Structures</span>
+                                    <span class="skill-tag-badge">SDLC Methodologies</span>
+                                </div>
+                            </div>
+
+                            <div class="skill-mini-card glass-card">
+                                <div class="sm-card-header">
+                                    <i class="fa-solid fa-palette sm-card-icon"></i>
+                                    <h4>UI & Design</h4>
+                                </div>
+                                <div class="sm-card-tags">
+                                    <span class="skill-tag-badge">Canva</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Internship Experience Section -->
+        <section id="experience" class="experience-section section-padding bg-alt">
+            <div class="container">
+                <div class="section-header reveal-element">
+                    <h2 class="section-title">Internship Experience</h2>
+                    <div class="section-underline"></div>
+                </div>
+
+                <div class="timeline-container">
+                    <div class="timeline-line"></div>
+                    
+                    <!-- Timeline Item 1 -->
+                    <div class="timeline-item reveal-element">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content glass-card">
+                            <span class="timeline-date"><i class="fa-solid fa-calendar-days"></i> May 2026 – Jul 2026</span>
+                            <h3 class="timeline-role">Java Developer Intern</h3>
+                            <h4 class="timeline-company">Gradtwin Services (OPC) Private Limited</h4>
+                            <ul class="timeline-details-list">
+                                <li>Focused on object-oriented application development using Core Java concepts.</li>
+                                <li>Implemented system tasks utilizing OOP tenets (Inheritance, Polymorphism, Encapsulation, Abstraction).</li>
+                                <li>Leveraged Collections framework, Exception Handling mechanisms, and algorithmic problem-solving.</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <!-- Timeline Item 2 -->
+                    <div class="timeline-item reveal-element">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content glass-card">
+                            <span class="timeline-date"><i class="fa-solid fa-calendar-days"></i> Feb 2026 – Mar 2026</span>
+                            <h3 class="timeline-role">Full Stack Development Intern</h3>
+                            <h4 class="timeline-company">The Developers Arena</h4>
+                            <ul class="timeline-details-list">
+                                <li>Contributed to front-end layout building and integrated server-side scripts.</li>
+                                <li>Applied structural CSS layouts for building user-friendly and fully responsive UI views.</li>
+                                <li>Worked on design concepts to establish lightweight, responsive web experiences.</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <!-- Timeline Item 3 -->
+                    <div class="timeline-item reveal-element">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content glass-card">
+                            <span class="timeline-date"><i class="fa-solid fa-calendar-days"></i> Jan 2026 – Mar 2026</span>
+                            <h3 class="timeline-role">Software Testing Intern</h3>
+                            <h4 class="timeline-company">Airlight – Naveen Alarm Systems</h4>
+                            <ul class="timeline-details-list">
+                                <li>Engaged in manual systems verification and defect detection on physical client solutions.</li>
+                                <li>Executed standardized functional test cases and registered status results.</li>
+                                <li>Assisted in tracking code errors, reporting quality defects, and mapping issues in developer reports.</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects" class="projects-section section-padding">
+            <div class="container">
+                <div class="section-header reveal-element">
+                    <h2 class="section-title">Key Projects</h2>
+                    <div class="section-underline"></div>
+                </div>
+
+                <div class="projects-grid">
+                    <!-- Project Card 1 -->
+                    <div class="project-card glass-card reveal-element">
+                        <div class="project-img-wrapper">
+                            <div class="project-gradient-placeholder proj-1-gradient">
+                                <i class="fa-solid fa-briefcase proj-placeholder-icon"></i>
+                            </div>
+                            <div class="project-tech-tags">
+                                <span class="tech-tag">Java</span>
+                                <span class="tech-tag">MySQL</span>
+                                <span class="tech-tag">HTML</span>
+                                <span class="tech-tag">CSS</span>
+                            </div>
+                        </div>
+                        <div class="project-info">
+                            <h3 class="project-title">Job Hiring Platform</h3>
+                            <p class="project-desc">
+                                A comprehensive recruiting portal mimicking platforms like LinkedIn and Naukri. Built structured application flows allowing user account registration, security controls, company job postings, search filters, and profile mapping.
+                            </p>
+                            <div class="project-features-list">
+                                <span><i class="fa-solid fa-circle-check"></i> User Registration</span>
+                                <span><i class="fa-solid fa-circle-check"></i> Login Verification</span>
+                                <span><i class="fa-solid fa-circle-check"></i> Job Posting Board</span>
+                                <span><i class="fa-solid fa-circle-check"></i> Search Engine</span>
+                            </div>
+                            <div class="project-actions">
+                                <a href="https://github.com" target="_blank" rel="noopener" class="project-link"><i class="fa-brands fa-github"></i> Repository</a>
+                                <a href="#" class="project-link details-trigger" data-project="job-hiring"><i class="fa-solid fa-circle-info"></i> Details</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Project Card 2 -->
+                    <div class="project-card glass-card reveal-element">
+                        <div class="project-img-wrapper">
+                            <div class="project-gradient-placeholder proj-2-gradient">
+                                <i class="fa-solid fa-hospital-user proj-placeholder-icon"></i>
+                            </div>
+                            <div class="project-tech-tags">
+                                <span class="tech-tag">Spring Boot</span>
+                                <span class="tech-tag">Java</span>
+                                <span class="tech-tag">REST API</span>
+                                <span class="tech-tag">MySQL</span>
+                            </div>
+                        </div>
+                        <div class="project-info">
+                            <h3 class="project-title">Hospital Management System</h3>
+                            <p class="project-desc">
+                                A modern patient care application designed to optimize healthcare service coordination. Incorporates clean service controls, structured Spring RESTful mappings, and schema validation to automate patient records, doctor allocations, and bookings.
+                            </p>
+                            <div class="project-features-list">
+                                <span><i class="fa-solid fa-circle-check"></i> Patient Admissions</span>
+                                <span><i class="fa-solid fa-circle-check"></i> Doctor Rotas</span>
+                                <span><i class="fa-solid fa-circle-check"></i> Live Bookings</span>
+                                <span><i class="fa-solid fa-circle-check"></i> Billing Automation</span>
+                            </div>
+                            <div class="project-actions">
+                                <a href="https://github.com" target="_blank" rel="noopener" class="project-link"><i class="fa-brands fa-github"></i> Repository</a>
+                                <a href="#" class="project-link details-trigger" data-project="hospital-system"><i class="fa-solid fa-circle-info"></i> Details</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Certifications Section -->
+        <section id="certifications" class="certifications-section section-padding bg-alt">
+            <div class="container">
+                <div class="section-header reveal-element">
+                    <h2 class="section-title">Certifications & Achievements</h2>
+                    <div class="section-underline"></div>
+                </div>
+
+                <div class="certs-grid">
+                    <!-- Cert 1 -->
+                    <div class="cert-card glass-card reveal-element">
+                        <div class="cert-badge-box">
+                            <i class="fa-solid fa-certificate cert-badge-icon"></i>
+                        </div>
+                        <h3 class="cert-title">Oracle Certified Associate, Java Programmer</h3>
+                        <p class="cert-issuer">Preparation Track & Learning Modules</p>
+                        <div class="cert-meta">
+                            <span class="cert-id"><i class="fa-solid fa-tag"></i> Verification Badge Pending</span>
+                        </div>
+                    </div>
+
+                    <!-- Cert 2 -->
+                    <div class="cert-card glass-card reveal-element">
+                        <div class="cert-badge-box">
+                            <i class="fa-solid fa-stamp cert-badge-icon"></i>
+                        </div>
+                        <h3 class="cert-title">Full Stack Developer Specialization</h3>
+                        <p class="cert-issuer">Gradtwin Academy & SEC Track</p>
+                        <div class="cert-meta">
+                            <span class="cert-id"><i class="fa-solid fa-tag"></i> Verifiable Credential</span>
+                        </div>
+                    </div>
+
+                    <!-- Cert 3 -->
+                    <div class="cert-card glass-card reveal-element">
+                        <div class="cert-badge-box">
+                            <i class="fa-solid fa-vial-circle-check cert-badge-icon"></i>
+                        </div>
+                        <h3 class="cert-title">Software Testing Foundation Certificate</h3>
+                        <p class="cert-issuer">Airlight QA Mentorship Assessment</p>
+                        <div class="cert-meta">
+                            <span class="cert-id"><i class="fa-solid fa-tag"></i> Internal Internship Grade A</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Achievements Subset -->
+                <div class="achievements-container section-padding-top">
+                    <h3 class="achievements-section-title reveal-element"><i class="fa-solid fa-award achievement-icon-heading"></i> Academic Achievements</h3>
+                    <div class="achievements-grid">
+                        <div class="achievement-card glass-card reveal-element">
+                            <div class="ach-icon-circle"><i class="fa-solid fa-ranking-star"></i></div>
+                            <h4>Top Academic Quartile</h4>
+                            <p>Maintained a competitive 8.10 CGPA over consecutive semesters within the IT Department.</p>
+                        </div>
+                        <div class="achievement-card glass-card reveal-element">
+                            <div class="ach-icon-circle"><i class="fa-solid fa-laptop-code"></i></div>
+                            <h4>Hackathon Innovator</h4>
+                            <p>Participated in college hackathons, resolving real-time database problems with Java integration.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="contact-section section-padding">
+            <div class="container">
+                <div class="section-header reveal-element">
+                    <h2 class="section-title">Get In Touch</h2>
+                    <div class="section-underline"></div>
+                </div>
+
+                <div class="contact-grid">
+                    <!-- Contact info cards -->
+                    <div class="contact-info-column reveal-element">
+                        <h3 class="contact-subtitle">Have a question or want to work together?</h3>
+                        <p class="contact-description">
+                            I am open to discussions regarding entry-level Software Developer roles, Software QA Tester positions, and Full-Stack developer opportunities. Let's build something scalable.
+                        </p>
+
+                        <div class="contact-cards-container">
+                            <a href="mailto:sriram130205@gmail.com" class="contact-mini-card glass-card">
+                                <div class="icon-wrap">
+                                    <i class="fa-solid fa-envelope"></i>
+                                </div>
+                                <div class="info-wrap">
+                                    <h4>Email Me</h4>
+                                    <p>sriram130205@gmail.com</p>
+                                </div>
+                            </a>
+
+                            <a href="tel:8680895658" class="contact-mini-card glass-card">
+                                <div class="icon-wrap">
+                                    <i class="fa-solid fa-phone"></i>
+                                </div>
+                                <div class="info-wrap">
+                                    <h4>Call Me</h4>
+                                    <p>+91 8680895658</p>
+                                </div>
+                            </a>
+
+                            <a href="https://www.linkedin.com/in/sriram-m-5658m" target="_blank" rel="noopener" class="contact-mini-card glass-card">
+                                <div class="icon-wrap">
+                                    <i class="fa-brands fa-linkedin-in"></i>
+                                </div>
+                                <div class="info-wrap">
+                                    <h4>LinkedIn Profile</h4>
+                                    <p>linkedin.com/in/sriram-m-5658m</p>
+                                </div>
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- Contact Form Card -->
+                    <div class="contact-form-column reveal-element">
+                        <div class="glass-card form-container-card">
+                            <h3 class="form-title">Send a Quick Message</h3>
+                            <form id="contact-form" class="contact-form" autocomplete="on">
+                                <div class="form-group-row">
+                                    <div class="form-group">
+                                        <label for="form-name">Full Name</label>
+                                        <input type="text" id="form-name" name="name" placeholder="John Doe" required>
+                                    </div>
+                                    <div class="form-group">
+                                        <label for="form-email">Email Address</label>
+                                        <input type="email" id="form-email" name="email" placeholder="john@example.com" required>
+                                    </div>
+                                </div>
+                                <div class="form-group">
+                                    <label for="form-subject">Subject</label>
+                                    <input type="text" id="form-subject" name="subject" placeholder="Opportunity/Project Details" required>
+                                </div>
+                                <div class="form-group">
+                                    <label for="form-message">Message</label>
+                                    <textarea id="form-message" name="message" rows="5" placeholder="Write your message here..." required></textarea>
+                                </div>
+                                <button type="submit" id="submit-btn" class="btn btn-primary btn-block">
+                                    <span>Send Message</span> <i class="fa-solid fa-paper-plane submit-icon"></i>
+                                </button>
+                                <div id="form-status" class="form-status-message"></div>
+                            </form>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-container">
+            <div class="footer-brand">
+                <a href="#hero" class="footer-logo">
+                    <span class="logo-bracket">&lt;</span>Sriram<span class="logo-dot">.</span>M<span class="logo-bracket">/&gt;</span>
+                </a>
+                <p class="footer-moto">Building functional backend architectures and modern web views.</p>
+            </div>
+            
+            <div class="footer-links">
+                <h4>Navigation</h4>
+                <ul>
+                    <li><a href="#hero">Home</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#skills">Skills</a></li>
+                    <li><a href="#experience">Experience</a></li>
+                    <li><a href="#projects">Projects</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-socials-column">
+                <h4>Follow Me</h4>
+                <div class="social-links-grid">
+                    <a href="https://www.linkedin.com/in/sriram-m-5658m" target="_blank" rel="noopener" class="footer-social-icon" aria-label="LinkedIn">
+                        <i class="fa-brands fa-linkedin-in"></i>
+                    </a>
+                    <a href="https://github.com" target="_blank" rel="noopener" class="footer-social-icon" aria-label="GitHub">
+                        <i class="fa-brands fa-github"></i>
+                    </a>
+                    <a href="mailto:sriram130205@gmail.com" class="footer-social-icon" aria-label="Email">
+                        <i class="fa-solid fa-envelope"></i>
+                    </a>
+                    <a href="tel:8680895658" class="footer-social-icon" aria-label="Phone">
+                        <i class="fa-solid fa-phone"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+        
+        <div class="footer-copyright-bar">
+            <p>&copy; 2026 Sriram M. All rights reserved. | Built with HTML5, CSS3, & JS</p>
+        </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <button id="back-to-top" class="back-to-top-btn" aria-label="Back to Top">
+        <i class="fa-solid fa-arrow-up"></i>
+    </button>
+
+    <!-- Custom JavaScript -->
+    <script src="script.js"></script>
+</body>
+</html>
